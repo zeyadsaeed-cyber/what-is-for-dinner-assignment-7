@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What's For Dinner</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-utensils"></i></div>
+        <div>
+          <h1>What's For Dinner</h1>
+          <p>Your daily meal inspiration</p>
+        </div>
+      </div>
+      <div class="nav-icons">
+        <i class="fa-solid fa-bookmark"></i>
+        <i class="fa-solid fa-clock-rotate-left"></i>
+        <i class="fa-solid fa-gear"></i>
+        <img class="profile" src="images/profile.jpg" alt="profile">
+      </div>
+      <i class="fa-solid fa-bars menu-btn" onclick="toggleMenu()"></i>
+    </div>
+
+    <div class="container">
+      <div class="mobile-menu" id="mobile-menu">
+        <div class="menu-item"><i class="fa-solid fa-bookmark"></i> Saved Recipes</div>
+        <div class="menu-item"><i class="fa-solid fa-clock-rotate-left"></i> Recent</div>
+        <div class="menu-item"><i class="fa-solid fa-gear"></i> Settings</div>
+        <div class="menu-item"><img src="images/profile.jpg" alt="profile"> Profile</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+
+      <div class="left">
+        <img id="meal-img" alt="meal">
+        <div class="rating">
+          <i class="fa-solid fa-star"></i>
+          <b id="rating"></b>
+          <span id="reviews"></span>
+        </div>
+        <div class="info">
+          <div>
+            <i class="fa-solid fa-clock orange"></i>
+            <p>Prep Time</p>
+            <b id="prep"></b>
+          </div>
+          <div>
+            <i class="fa-solid fa-fire-burner red"></i>
+            <p>Cook Time</p>
+            <b id="cook"></b>
+          </div>
+          <div>
+            <i class="fa-solid fa-users blue"></i>
+            <p>Servings</p>
+            <b id="servings"></b>
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="top">
+          <div>
+            <span class="level" id="level"></span>
+            <span class="cuisine" id="cuisine"></span>
+            <h2 id="meal-name"></h2>
+            <p class="desc" id="desc"></p>
+          </div>
+          <div class="btns">
+            <div class="btn"><i class="fa-solid fa-bookmark"></i></div>
+            <div class="btn"><i class="fa-solid fa-share-nodes"></i></div>
+          </div>
+        </div>
+
+        <div class="warning" id="warning">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <div>
+            <h4>Extended Preparation Time</h4>
+            <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+          </div>
+        </div>
+
+        <div class="tabs">
+          <button class="tab active" onclick="showTab(0)"><i class="fa-solid fa-list-check"></i> Ingredients</button>
+          <button class="tab" onclick="showTab(1)"><i class="fa-solid fa-book-open"></i> Instructions</button>
+          <button class="tab" onclick="showTab(2)"><i class="fa-solid fa-chart-pie"></i> Nutrition</button>
+          <button class="tab" onclick="showTab(3)"><i class="fa-solid fa-lightbulb"></i> Chef's Tips</button>
+        </div>
+
+        <div class="tab-box">
+          <div class="content" id="ingredients"></div>
+          <div class="content" id="steps"></div>
+          <div class="content" id="nutrition"></div>
+          <div class="content" id="tips"></div>
+        </div>
+
+        <div class="bottom">
+          <button class="another" onclick="anotherRecipe()"><i class="fa-solid fa-rotate"></i> Try Another Recipe</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
